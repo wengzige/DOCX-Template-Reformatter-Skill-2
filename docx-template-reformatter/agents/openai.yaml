@@ -1,0 +1,4 @@
+interface:
+  display_name: "DOCX 模板排版"
+  short_description: "按模板对乱格式 DOCX 自动排版并可统一标题字体"
+  default_prompt: "请使用该 skill：先可选修正模板同级标题字体，再用模板对原稿进行排版，输出新 DOCX。"
